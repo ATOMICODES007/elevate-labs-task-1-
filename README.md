@@ -65,7 +65,7 @@ these were the results
 
 ![alt text](image-1.png)
 
-sibsp and parch are considered for removing outliers as they were not very significant outliers
+sibsp and parch are not considered for removing outliers as they were not very significant outliers
 
 outliers for age and fare were calculated using interquartile method 
 
