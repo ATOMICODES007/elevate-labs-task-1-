@@ -2,7 +2,7 @@
 Downloaded the titanic dataset from kaggle work with.The dataset can be found in the archive folder.
 
 # STEP2: 
-Loaded the dataset into the main.ipynb
+Loaded the dataset into the main.ipynb and exported it as out.xlsx for reading purpose.
 
 # STEP 3:
 extracted info about the dataset before proceeding.
