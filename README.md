@@ -47,7 +47,7 @@ dtype: int64
 
 # STEP 4:
 filled missing age values with median as age is continous data. Embarked was filled with mode as its catogorical data.
-cabin column was delelted because more than 50 % of entries are missing
+cabin column was deleted because more than 50 % of entries are missing
 
 # STEP 5:
 
